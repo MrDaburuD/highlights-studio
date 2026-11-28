@@ -1,0 +1,34 @@
+# Видео и аудио: исходники и результаты не хранятся в репозитории
+*.mkv
+*.mp4
+*.mov
+*.avi
+*.wav
+*.flac
+*.aac
+
+# Рабочие папки проекта (анализ, временные файлы, результаты)
+/analysis/
+/work/
+/out/
+
+# Личные настройки
+config.local.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Сборка exe
+/build/
+/dist/
+*.spec
+
+# Редакторы и ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

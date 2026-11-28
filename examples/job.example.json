@@ -1,0 +1,21 @@
+[
+  {
+    "name": "stream_4",
+    "game": ["game_4.mkv"],
+    "cam": ["webc_4.mkv"],
+    "mode": "project",
+    "minutes": 15,
+    "tolerance": 3,
+    "tiktok_min": 6,
+    "tiktok_max": 9,
+    "top_h": 1264,
+    "cam_h": 656,
+    "pip_corner": "br",
+    "game_fill": "blur",
+    "whisper_model": "small",
+    "encoder": "libx264",
+    "game_volume": 0.7,
+    "mic_volume": 1.0,
+    "watermark": "@mychannel"
+  }
+]
